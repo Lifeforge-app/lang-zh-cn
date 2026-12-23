@@ -74,7 +74,8 @@
       "displayName": "显示名称",
       "fontFamily": "字体家族",
       "fontWeight": "字体粗细",
-      "fontFile": "字体文件"
+      "fontFile": "字体文件",
+      "previewText": "预览文本"
     },
     "modals": {
       "fontFamilySelector": "字体家族选择器",
@@ -155,5 +156,9 @@
     "colorHex": "颜色十六进制"
   },
   "notApplicable": "不适用",
-  "unsupportedModulesWarning": "以下模块不支持所选语言："
+  "unsupportedModulesWarning": "以下模块不支持所选语言：",
+  "applyThemeToLoginSelector": {
+    "title": "将主题应用到登录页",
+    "desc": "在登录页使用您选择的外观和语言。"
+  }
 }

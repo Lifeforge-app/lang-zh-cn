@@ -275,7 +275,6 @@
     "viewMode": "显示方式"
   },
   "sidebar": {
-    "categories": {},
     "buttons": {
       "signOut": "登出",
       "accountSettings": "账户设置"
@@ -297,28 +296,7 @@
     "action": {
       "create": "创建",
       "update": "更新",
-      "delete": "删除",
-      "rename": "重命名",
-      "pin": "置顶",
-      "unpin": "取消置顶",
-      "archive": "归档",
-      "unarchive": "取消归档",
-      "remove": "移除",
-      "add": "添加",
-      "save": "保存",
-      "public": "公开",
-      "private": "设为私人",
-      "replace": "替换",
-      "clearMedium": "清除",
-      "thumbnail": "更新缩略图",
-      "generate": "生成",
-      "cleanedup": "清理",
-      "summarized": "总结",
-      "unlock": "解锁",
-      "download": "下载",
-      "NASFilesReady": " 文件已准备好下载。前往您的NAS。",
-      "addedToFavourites": "添加到收藏夹",
-      "removedFromFavourites": "从收藏夹中移除"
+      "delete": "删除"
     },
     "redirected": "已重定向",
     "redirecting": "重定向中...",
@@ -338,7 +316,10 @@
     "or": "或",
     "buttons": {
       "signIn": "登录",
-      "proceed": "继续"
+      "proceed": "继续",
+      "forgotPassword": "忘记密码？",
+      "resetPassword": "重置密码",
+      "backToSignIn": "返回登录"
     },
     "inputs": {
       "emailOrUsername": {
@@ -400,7 +381,9 @@
       "quotaExceeded": "最大尝试次数已达到。请稍后再试。",
       "unknownError": "未知错误。请稍后再试。",
       "userCreated": "账户创建成功！欢迎来到 LifeForge。",
-      "invalidLoginAttempt": "无效的登录尝试。请再试一次。"
+      "invalidLoginAttempt": "无效的登录尝试。请再试一次。",
+      "passwordResetSent": "密码重置链接已发送至账户邮箱。",
+      "passwordResetInvalid": "此重置链接无效或已过期。请重新请求。"
     },
     "qrLogin": {
       "title": "扫码登录",
@@ -420,6 +403,14 @@
       "sessionNotFound": "会话未找到或已过期",
       "alreadyApproved": "会话已被批准",
       "close": "关闭"
+    },
+    "resetPassword": {
+      "title": "重置密码",
+      "desc": "为您的账户选择新密码。",
+      "invalidTitle": "无效的重置链接",
+      "invalidDesc": "此密码重置链接无效或已过期。",
+      "successTitle": "密码已重置",
+      "successDesc": "您的密码已更新，现在可以使用新密码登录。"
     }
   },
   "vault": {
