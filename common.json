@@ -1,6 +1,7 @@
 {
   "buttons": {
     "create": "创建",
+    "createAll": "全部创建",
     "update": "更新",
     "edit": "编辑",
     "rename": "重命名",
