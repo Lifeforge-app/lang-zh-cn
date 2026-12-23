@@ -417,7 +417,8 @@
       "scanQRCode": "扫描二维码登录",
       "invalidQR": "无效的二维码",
       "sessionNotFound": "会话未找到或已过期",
-      "alreadyApproved": "会话已被批准"
+      "alreadyApproved": "会话已被批准",
+      "close": "关闭"
     }
   },
   "vault": {
