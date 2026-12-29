@@ -385,25 +385,6 @@
       "passwordResetSent": "密码重置链接已发送至账户邮箱。",
       "passwordResetInvalid": "此重置链接无效或已过期。请重新请求。"
     },
-    "qrLogin": {
-      "title": "扫码登录",
-      "description": "使用其他设备登录您的账户。",
-      "expired": "二维码已过期",
-      "clickToRefresh": "点击刷新",
-      "approved": "登录已批准！正在跳转...",
-      "waiting": "等待批准中...",
-      "approvalTitle": "批准登录",
-      "approvalDescription": "一台设备正在请求登录您的账户",
-      "browserInfo": "设备信息",
-      "approve": "批准登录",
-      "deny": "拒绝",
-      "success": "登录已成功批准",
-      "scanQRCode": "扫描二维码登录",
-      "invalidQR": "无效的二维码",
-      "sessionNotFound": "会话未找到或已过期",
-      "alreadyApproved": "会话已被批准",
-      "close": "关闭"
-    },
     "resetPassword": {
       "title": "重置密码",
       "desc": "为您的账户选择新密码。",
